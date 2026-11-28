@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="az"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kim milyonçu olmaq istəyir?</title>
+<link rel="stylesheet" href="style.css"></head><body>
+
+<section id="start" class="screen on"><div class="card">
+ <h1>MİLYONÇU</h1><p class="sub">İntellektual bilik yarışı</p>
+ <input id="name" placeholder="Adınız" maxlength="20">
+ <button id="play">Oyuna başla</button>
+ <button id="resume" hidden>Oyunu davam etdir</button>
+ <button id="rulesBtn" class="ghost">Qaydalar</button>
+ <label class="chk"><input type="checkbox" id="snd" checked> Səs effektləri</label>
+ <div id="rules" hidden>15 sualı düzgün cavablandırın. 5-ci və 10-cu mərhələlər təhlükəsizdir: səhv etsəniz, son keçdiyiniz təhlükəsiz məbləği qazanırsınız. 4 köməyin hər biri yalnız bir dəfə istifadə olunur.</div>
+ <div id="loadErr" hidden>questions.json avtomatik yüklənmədi (fayl birbaşa açılıb). Zəhmət olmasa faylı özünüz seçin:<br><input type="file" id="file" accept=".json"></div>
+</div></section>
+
+<section id="game" class="screen">
+ <aside class="panel" id="ladderBox"><h3>Mükafatlar</h3><ol id="ladder"></ol></aside>
+ <main>
+  <div class="meta"><span id="cat"></span><span id="lvl"></span></div>
+  <div class="qbox" id="qtext"></div>
+  <div class="answers">
+   <button class="ans" data-i="0"><b>A</b><span></span></button>
+   <button class="ans" data-i="1"><b>B</b><span></span></button>
+   <button class="ans" data-i="2"><b>C</b><span></span></button>
+   <button class="ans" data-i="3"><b>D</b><span></span></button>
+  </div>
+  <div id="expl"></div>
+  <div class="actions"><button id="confirm">Cavabı təsdiqlə</button><button id="next" hidden>Növbəti sual</button></div>
+ </main>
+ <aside class="panel">
+  <h3>Köməklər</h3>
+  <div class="lifes">
+   <button class="life" data-l="f">50/50</button>
+   <button class="life" data-l="a">Tamaşaçılar</button>
+   <button class="life" data-l="p">Dostuna zəng</button>
+   <button class="life" data-l="s">Sualı dəyiş</button>
+  </div>
+  <div id="info"></div>
+  <div class="player">Oyunçu: <b id="pname"></b><br>Düzgün: <b id="sok">0</b> · Səhv: <b id="sbad">0</b><br>Qazanılan: <b id="prize">0 AZN</b></div>
+ </aside>
+</section>
+
+<section id="end" class="screen"><div class="card">
+ <h1 id="endTitle"></h1>
+ <p class="big" id="endPrize"></p>
+ <p>Düzgün cavab: <b id="eok"></b> · Səhv cavab: <b id="ebad"></b></p>
+ <button id="restart">Yenidən başla</button>
+</div></section>
+
+<script src="script.js"></script></body></html>

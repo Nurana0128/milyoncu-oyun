@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "question": "Azərbaycan Xalq Cümhuriyyəti neçənci ildə yaradılıb?",
+  "options": ["1917", "1918", "1920", "1921"],
+  "answer": "B",
+  "category": "Azərbaycan tarixi",
+  "difficulty": 1,
+  "explanation": "Azərbaycan Xalq Cümhuriyyəti 1918-ci il mayın 28-də yaradılıb."
+ },
+ {
+  "id": 2,
+  "question": "Azərbaycanın dövlət müstəqilliyinin bərpası haqqında Konstitusiya Aktı hansı ildə qəbul edilib?",
+  "options": ["1989", "1990", "1991", "1993"],
+  "answer": "C",
+  "category": "Azərbaycan tarixi",
+  "difficulty": 1,
+  "explanation": "Konstitusiya Aktı 1991-ci il oktyabrın 18-də qəbul edilib."
+ },
+ {
+  "id": 3,
+  "question": "Azərbaycan Xalq Cümhuriyyətinin birinci hökumətinin (Nazirlər Şurasının) sədri kim olub?",
+  "options": ["Məhəmməd Əmin Rəsulzadə", "Nəsib bəy Yusifbəyli", "Əlimərdan bəy Topçubaşov", "Fətəli xan Xoyski"],
+  "answer": "D",
+  "category": "Azərbaycan tarixi",
+  "difficulty": 3,
+  "explanation": "Birinci hökumətin sədri Fətəli xan Xoyski olub."
+ },
+ {
+  "id": 4,
+  "question": "Qarabağ xanlığının banisi kimdir?",
+  "options": ["Pənahəli xan", "İbrahimxəlil xan", "Mehdiqulu xan", "Nadir şah"],
+  "answer": "A",
+  "category": "Azərbaycan tarixi",
+  "difficulty": 3,
+  "explanation": "Qarabağ xanlığının əsasını Cavanşir tayfasından olan Pənahəli xan qoyub."
+ },
+ {
+  "id": 5,
+  "question": "1918-ci ildə Bakını azad edən Qafqaz İslam Ordusuna kim komandanlıq edib?",
+  "options": ["Mürsəl Paşa", "Xəlil Paşa", "Nuri Paşa", "Əhməd İzzət Paşa"],
+  "answer": "C",
+  "category": "Azərbaycan tarixi",
+  "difficulty": 5,
+  "explanation": "Qafqaz İslam Ordusunun komandanı Nuri Paşa idi; ordu 1918-ci il sentyabrın 15-də Bakıya daxil olub."
+ },
+ {
+  "id": 6,
+  "question": "İkinci Dünya müharibəsi neçənci ildə başlayıb?",
+  "options": ["1914", "1939", "1941", "1945"],
+  "answer": "B",
+  "category": "Dünya tarixi",
+  "difficulty": 1,
+  "explanation": "Müharibə 1939-cu il sentyabrın 1-də Almaniyanın Polşaya hücumu ilə başlayıb."
+ },
+ {
+  "id": 7,
+  "question": "Kristofor Kolumb ilk dəfə Amerika sahillərinə hansı ildə çatıb?",
+  "options": ["1453", "1492", "1498", "1519"],
+  "answer": "B",
+  "category": "Dünya tarixi",
+  "difficulty": 1,
+  "explanation": "Kolumb 1492-ci ildə Bahama adalarına çatıb."
+ },
+ {
+  "id": 8,
+  "question": "Böyük Fransa inqilabı neçənci ildə başlayıb?",
+  "options": ["1789", "1776", "1799", "1815"],
+  "answer": "A",
+  "category": "Dünya tarixi",
+  "difficulty": 3,
+  "explanation": "Böyük Fransa inqilabı 1789-cu ildə Bastiliyanın alınması ilə başlayıb."
+ },
+ {
+  "id": 9,
+  "question": "Berlin divarı hansı ildə yıxılıb?",
+  "options": ["1985", "1987", "1989", "1991"],
+  "answer": "C",
+  "category": "Dünya tarixi",
+  "difficulty": 3,
+  "explanation": "Berlin divarı 1989-cu il noyabrın 9-da açılıb və sonradan sökülüb."
+ },
+ {
+  "id": 10,
+  "question": "1648-ci ildə imzalanmış Vestfaliya sülhü hansı müharibəyə son qoyub?",
+  "options": ["Yüzillik müharibə", "Yeddiillik müharibə", "Napoleon müharibələri", "Otuzillik müharibə"],
+  "answer": "D",
+  "category": "Dünya tarixi",
+  "difficulty": 5,
+  "explanation": "Vestfaliya sülhü Avropada Otuzillik müharibəni (1618–1648) başa çatdırıb."
+ },
+ {
+  "id": 11,
+  "question": "Azərbaycanın şərq sərhədini hansı dəniz təşkil edir?",
+  "options": ["Qara dəniz", "Xəzər dənizi", "Aralıq dənizi", "Azov dənizi"],
+  "answer": "B",
+  "category": "Azərbaycan coğrafiyası",
+  "difficulty": 1,
+  "explanation": "Azərbaycan şərqdən Xəzər dənizi ilə həmsərhəddir."
+ },
+ {
+  "id": 12,
+  "question": "Azərbaycan ərazisindən keçən ən uzun çay hansıdır?",
+  "options": ["Araz", "Qanıx", "Samur", "Kür"],
+  "answer": "D",
+  "category": "Azərbaycan coğrafiyası",
+  "difficulty": 1,
+  "explanation": "Kür Cənubi Qafqazın ən uzun çayıdır və Azərbaycan ərazisindən keçir."
+ },
+ {
+  "id": 13,
+  "question": "Azərbaycanın ən yüksək zirvəsi hansıdır?",
+  "options": ["Bazardüzü", "Şahdağ", "Tufandağ", "Babadağ"],
+  "answer": "A",
+  "category": "Azərbaycan coğrafiyası",
+  "difficulty": 3,
+  "explanation": "Bazardüzü zirvəsinin hündürlüyü 4466 metrdir."
+ },
+ {
+  "id": 14,
+  "question": "Azərbaycanda çay və sitrus meyvələri əsasən hansı bölgədə yetişdirilir?",
+  "options": ["Şəki-Zaqatala", "Gəncə-Qazax", "Abşeron", "Lənkəran-Astara"],
+  "answer": "D",
+  "category": "Azərbaycan coğrafiyası",
+  "difficulty": 3,
+  "explanation": "Lənkəran-Astara bölgəsinin rütubətli subtropik iqlimi çay və sitrus bitkiləri üçün əlverişlidir."
+ },
+ {
+  "id": 15,
+  "question": "Qobustan Qaya Təsvirləri Mədəni Landşaftı hansı ildə UNESCO-nun Dünya İrsi siyahısına daxil edilib?",
+  "options": ["2000", "2003", "2007", "2019"],
+  "answer": "C",
+  "category": "Azərbaycan coğrafiyası",
+  "difficulty": 5,
+  "explanation": "Qobustan 2007-ci ildə UNESCO-nun Dünya İrsi siyahısına daxil edilib."
+ },
+ {
+  "id": 16,
+  "question": "Dünyanın ən böyük okeanı hansıdır?",
+  "options": ["Atlantik okeanı", "Hind okeanı", "Sakit okean", "Şimal Buzlu okeanı"],
+  "answer": "C",
+  "category": "Dünya coğrafiyası",
+  "difficulty": 1,
+  "explanation": "Sakit okean Yer səthinin təxminən üçdə birini əhatə edir."
+ },
+ {
+  "id": 17,
+  "question": "Avstraliyanın paytaxtı hansı şəhərdir?",
+  "options": ["Sidney", "Melburn", "Perth", "Kanberra"],
+  "answer": "D",
+  "category": "Dünya coğrafiyası",
+  "difficulty": 1,
+  "explanation": "Avstraliyanın paytaxtı Kanberradır."
+ },
+ {
+  "id": 18,
+  "question": "Dünyanın ən dərin gölü hansıdır?",
+  "options": ["Baykal", "Viktoriya", "Superior", "Tanqanyika"],
+  "answer": "A",
+  "category": "Dünya coğrafiyası",
+  "difficulty": 3,
+  "explanation": "Baykal gölünün maksimum dərinliyi təxminən 1642 metrdir."
+ },
+ {
+  "id": 19,
+  "question": "Aralıq dənizini Atlantik okeanı ilə birləşdirən boğaz hansıdır?",
+  "options": ["Bosfor", "Cəbəllütariq", "Hörmüz", "Malakka"],
+  "answer": "B",
+  "category": "Dünya coğrafiyası",
+  "difficulty": 3,
+  "explanation": "Cəbəllütariq boğazı Aralıq dənizini Atlantik okeanı ilə birləşdirir."
+ },
+ {
+  "id": 20,
+  "question": "Afrikanın ən hündür dağı olan Kilimancaro hansı ölkənin ərazisində yerləşir?",
+  "options": ["Keniya", "Uqanda", "Tanzaniya", "Efiopiya"],
+  "answer": "C",
+  "category": "Dünya coğrafiyası",
+  "difficulty": 5,
+  "explanation": "Kilimancaro dağı Tanzaniya ərazisindədir."
+ },
+ {
+  "id": 21,
+  "question": "İlin neçə ayı 31 gündən ibarətdir?",
+  "options": ["5", "6", "7", "8"],
+  "answer": "C",
+  "category": "Ümumi biliklər",
+  "difficulty": 1,
+  "explanation": "Yanvar, mart, may, iyul, avqust, oktyabr və dekabr aylarında 31 gün var."
+ },
+ {
+  "id": 22,
+  "question": "Svetoforda dayanmaq siqnalı hansı rəngdir?",
+  "options": ["Yaşıl", "Sarı", "Mavi", "Qırmızı"],
+  "answer": "D",
+  "category": "Ümumi biliklər",
+  "difficulty": 1,
+  "explanation": "Qırmızı işıq hərəkəti dayandırmaq tələbini bildirir."
+ },
+ {
+  "id": 23,
+  "question": "Azərbaycan Respublikasının dövlət bayrağındakı mavi rəng nəyi ifadə edir?",
+  "options": ["Türkçülüyü", "İslam dinini", "Müasirliyi və demokratiyanı", "Sülhü"],
+  "answer": "A",
+  "category": "Ümumi biliklər",
+  "difficulty": 3,
+  "explanation": "Bayraqda mavi rəng türkçülüyü, qırmızı müasirliyi, yaşıl isə İslam sivilizasiyasını ifadə edir."
+ },
+ {
+  "id": 24,
+  "question": "Birləşmiş Millətlər Təşkilatının baş qərargahı hansı şəhərdədir?",
+  "options": ["Cenevrə", "Paris", "Brüssel", "Nyu-York"],
+  "answer": "D",
+  "category": "Ümumi biliklər",
+  "difficulty": 3,
+  "explanation": "BMT-nin baş qərargahı ABŞ-ın Nyu-York şəhərindədir."
+ },
+ {
+  "id": 25,
+  "question": "Beynəlxalq Qırmızı Xaç Komitəsinin qərargahı hansı şəhərdə yerləşir?",
+  "options": ["Nyu-York", "Paris", "Cenevrə", "Vyana"],
+  "answer": "C",
+  "category": "Ümumi biliklər",
+  "difficulty": 5,
+  "explanation": "Beynəlxalq Qırmızı Xaç Komitəsi İsveçrənin Cenevrə şəhərində yerləşir."
+ },
+ {
+  "id": 26,
+  "question": "Suyun kimyəvi formulu hansıdır?",
+  "options": ["CO2", "H2O", "O2", "NaCl"],
+  "answer": "B",
+  "category": "Elm",
+  "difficulty": 1,
+  "explanation": "Su molekulu iki hidrogen və bir oksigen atomundan ibarətdir: H2O."
+ },
+ {
+  "id": 27,
+  "question": "Su normal atmosfer təzyiqində neçə dərəcə Selsiyə qaynayır?",
+  "options": ["80°C", "90°C", "100°C", "120°C"],
+  "answer": "C",
+  "category": "Elm",
+  "difficulty": 1,
+  "explanation": "Normal atmosfer təzyiqində suyun qaynama temperaturu 100°C-dir."
+ },
+ {
+  "id": 28,
+  "question": "Bitkilər fotosintez zamanı havadan hansı qazı udur?",
+  "options": ["Karbon qazı", "Oksigen", "Azot", "Hidrogen"],
+  "answer": "A",
+  "category": "Elm",
+  "difficulty": 3,
+  "explanation": "Bitkilər fotosintez zamanı karbon qazını udur və oksigen ayırır."
+ },
+ {
+  "id": 29,
+  "question": "İnsan bədəninin ən böyük orqanı hansıdır?",
+  "options": ["Qaraciyər", "Ağciyər", "Beyin", "Dəri"],
+  "answer": "D",
+  "category": "Elm",
+  "difficulty": 3,
+  "explanation": "Dəri sahəsinə və çəkisinə görə insan bədəninin ən böyük orqanıdır."
+ },
+ {
+  "id": 30,
+  "question": "Dövri cədvəldə atom nömrəsi 26 olan element hansıdır?",
+  "options": ["Mis", "Dəmir", "Sink", "Nikel"],
+  "answer": "B",
+  "category": "Elm",
+  "difficulty": 5,
+  "explanation": "Atom nömrəsi 26 olan element dəmirdir (Fe)."
+ },
+ {
+  "id": 31,
+  "question": "İnternetdə istifadə olunan WWW qısaltması nəyi bildirir?",
+  "options": ["World Wide Web", "World Web Window", "Wide World Web", "Web World Wire"],
+  "answer": "A",
+  "category": "Texnologiya",
+  "difficulty": 1,
+  "explanation": "WWW «World Wide Web» ifadəsinin qısaltmasıdır."
+ },
+ {
+  "id": 32,
+  "question": "Kompüterin «beyni» adlanan əsas hesablama hissəsi hansıdır?",
+  "options": ["Monitor", "Klaviatura", "Prosessor (CPU)", "Printer"],
+  "answer": "C",
+  "category": "Texnologiya",
+  "difficulty": 1,
+  "explanation": "Prosessor kompüterdə əmrləri icra edən və hesablamaları aparan əsas hissədir."
+ },
+ {
+  "id": 33,
+  "question": "1 bayt neçə bitdən ibarətdir?",
+  "options": ["8", "4", "16", "32"],
+  "answer": "A",
+  "category": "Texnologiya",
+  "difficulty": 3,
+  "explanation": "Bir bayt 8 bitdən ibarətdir."
+ },
+ {
+  "id": 34,
+  "question": "Veb-brauzerlərdə səhifələrə interaktivlik əlavə edən əsas proqramlaşdırma dili hansıdır?",
+  "options": ["Python", "C++", "Java", "JavaScript"],
+  "answer": "D",
+  "category": "Texnologiya",
+  "difficulty": 3,
+  "explanation": "JavaScript brauzerlərdə işləyən əsas skript dilidir."
+ },
+ {
+  "id": 35,
+  "question": "İnternetin sələfi sayılan, 1969-cu ildə yaradılmış şəbəkə hansıdır?",
+  "options": ["Ethernet", "ARPANET", "Bluetooth", "Intranet"],
+  "answer": "B",
+  "category": "Texnologiya",
+  "difficulty": 5,
+  "explanation": "ARPANET ABŞ-da yaradılmış ilk paket kommutasiyalı şəbəkə idi və internetin sələfi sayılır."
+ },
+ {
+  "id": 36,
+  "question": "12 × 12 neçə edir?",
+  "options": ["124", "132", "144", "156"],
+  "answer": "C",
+  "category": "Riyaziyyat",
+  "difficulty": 1,
+  "explanation": "12 × 12 = 144."
+ },
+ {
+  "id": 37,
+  "question": "Üçbucağın daxili bucaqlarının cəmi neçə dərəcədir?",
+  "options": ["90°", "180°", "270°", "360°"],
+  "answer": "B",
+  "category": "Riyaziyyat",
+  "difficulty": 1,
+  "explanation": "Hər üçbucağın daxili bucaqlarının cəmi 180°-dir."
+ },
+ {
+  "id": 38,
+  "question": "169 ədədinin kvadrat kökü neçədir?",
+  "options": ["13", "14", "15", "12"],
+  "answer": "A",
+  "category": "Riyaziyyat",
+  "difficulty": 3,
+  "explanation": "13 × 13 = 169, deməli √169 = 13."
+ },
+ {
+  "id": 39,
+  "question": "Radiusu r olan dairənin sahəsi hansı düsturla hesablanır?",
+  "options": ["2πr", "πr", "πr²", "2πr²"],
+  "answer": "C",
+  "category": "Riyaziyyat",
+  "difficulty": 3,
+  "explanation": "Dairənin sahəsi S = πr² düsturu ilə tapılır."
+ },
+ {
+  "id": 40,
+  "question": "sin 30° neçəyə bərabərdir?",
+  "options": ["√2/2", "√3/2", "1", "1/2"],
+  "answer": "D",
+  "category": "Riyaziyyat",
+  "difficulty": 5,
+  "explanation": "sin 30° = 1/2."
+ },
+ {
+  "id": 41,
+  "question": "Ardıcıllığı davam etdirin: 2, 4, 6, 8, ?",
+  "options": ["10", "12", "9", "14"],
+  "answer": "A",
+  "category": "Məntiq",
+  "difficulty": 1,
+  "explanation": "Hər addımda 2 əlavə olunur, növbəti ədəd 10-dur."
+ },
+ {
+  "id": 42,
+  "question": "Çərşənbə axşamından 3 gün sonra hansı gün gəlir?",
+  "options": ["Cümə axşamı", "Çərşənbə", "Şənbə", "Cümə"],
+  "answer": "D",
+  "category": "Məntiq",
+  "difficulty": 1,
+  "explanation": "Çərşənbə axşamından sonra çərşənbə, cümə axşamı və cümə gəlir; 3 gün sonra cümədir."
+ },
+ {
+  "id": 43,
+  "question": "Ardıcıllığı davam etdirin: 1, 4, 9, 16, ?",
+  "options": ["20", "24", "25", "36"],
+  "answer": "C",
+  "category": "Məntiq",
+  "difficulty": 3,
+  "explanation": "Ardıcıllıq natural ədədlərin kvadratlarıdır: 5² = 25."
+ },
+ {
+  "id": 44,
+  "question": "Fermerin 17 qoyunu var idi. 9-dan başqa hamısı öldü. Neçə qoyun sağ qalıb?",
+  "options": ["17", "8", "0", "9"],
+  "answer": "D",
+  "category": "Məntiq",
+  "difficulty": 3,
+  "explanation": "«9-dan başqa hamısı öldü» ifadəsi o deməkdir ki, 9 qoyun sağ qalıb."
+ },
+ {
+  "id": 45,
+  "question": "Qutuda 5 qırmızı və 3 mavi top var. Gözüyumulu ən azı neçə top çıxarsaq, mütləq ən azı bir qırmızı top çıxmış olarıq?",
+  "options": ["2", "3", "4", "5"],
+  "answer": "C",
+  "category": "Məntiq",
+  "difficulty": 5,
+  "explanation": "Ən pis halda ilk 3 top mavi ola bilər, ona görə 4-cü topun mütləq qırmızı olması üçün 4 top çıxarmaq lazımdır."
+ },
+ {
+  "id": 46,
+  "question": "«Titanik» (1997) filminin rejissoru kimdir?",
+  "options": ["James Cameron", "Steven Spielberg", "Christopher Nolan", "Ridley Scott"],
+  "answer": "A",
+  "category": "Kino və seriallar",
+  "difficulty": 2,
+  "explanation": "«Titanik» filmini James Cameron çəkib."
+ },
+ {
+  "id": 47,
+  "question": "«Harri Potter» film seriyasında baş qəhrəmanı hansı aktyor canlandırıb?",
+  "options": ["Elijah Wood", "Daniel Radcliffe", "Rupert Grint", "Tom Felton"],
+  "answer": "B",
+  "category": "Kino və seriallar",
+  "difficulty": 2,
+  "explanation": "Harri Potter rolunu Daniel Radcliffe oynayıb."
+ },
+ {
+  "id": 48,
+  "question": "«Şrek» cizgi filmi hansı kinostudiya tərəfindən istehsal olunub?",
+  "options": ["Pixar", "Disney", "DreamWorks", "Warner Bros."],
+  "answer": "C",
+  "category": "Kino və seriallar",
+  "difficulty": 3,
+  "explanation": "«Şrek» DreamWorks Animation studiyasının əsəridir."
+ },
+ {
+  "id": 49,
+  "question": "«Taxtlar oyunu» (Game of Thrones) serialı hansı televiziya kanalında yayımlanıb?",
+  "options": ["Netflix", "AMC", "BBC", "HBO"],
+  "answer": "D",
+  "category": "Kino və seriallar",
+  "difficulty": 3,
+  "explanation": "«Taxtlar oyunu» 2011–2019-cu illərdə HBO kanalında yayımlanıb."
+ },
+ {
+  "id": 50,
+  "question": "2020-ci ildə «Ən yaxşı film» Oskarını qazanan «Parazit» (Parasite) filmi hansı ölkənin istehsalıdır?",
+  "options": ["Yaponiya", "Çin", "Cənubi Koreya", "Tailand"],
+  "answer": "C",
+  "category": "Kino və seriallar",
+  "difficulty": 5,
+  "explanation": "«Parazit» Cənubi Koreya istehsalı olub və Bong Joon-ho tərəfindən çəkilib."
+ },
+ {
+  "id": 51,
+  "question": "Aşağıdakılardan hansı Azərbaycanın milli simli musiqi alətidir?",
+  "options": ["Zurna", "Tar", "Nağara", "Balaban"],
+  "answer": "B",
+  "category": "Musiqi",
+  "difficulty": 2,
+  "explanation": "Tar Azərbaycanın ən məşhur milli simli musiqi alətlərindən biridir."
+ },
+ {
+  "id": 52,
+  "question": "Musiqidə əsas notların sayı neçədir?",
+  "options": ["5", "6", "7", "8"],
+  "answer": "C",
+  "category": "Musiqi",
+  "difficulty": 2,
+  "explanation": "Əsas notlar yeddidir: do, re, mi, fa, sol, lya, si."
+ },
+ {
+  "id": 53,
+  "question": "«Leyli və Məcnun» operasının bəstəkarı kimdir?",
+  "options": ["Üzeyir Hacıbəyli", "Qara Qarayev", "Fikrət Əmirov", "Səid Rüstəmov"],
+  "answer": "A",
+  "category": "Musiqi",
+  "difficulty": 4,
+  "explanation": "«Leyli və Məcnun» Üzeyir Hacıbəylinin 1908-ci ildə yazdığı, Şərqdə ilk opera sayılan əsərdir."
+ },
+ {
+  "id": 54,
+  "question": "Azərbaycan Eurovision mahnı müsabiqəsində hansı ildə qalib olub?",
+  "options": ["2009", "2010", "2011", "2012"],
+  "answer": "C",
+  "category": "Musiqi",
+  "difficulty": 4,
+  "explanation": "Ell və Nikki «Running Scared» mahnısı ilə 2011-ci ildə qalib gəlib."
+ },
+ {
+  "id": 55,
+  "question": "Üzeyir Hacıbəyli «Arşın mal alan» musiqili komediyasını hansı ildə yazıb?",
+  "options": ["1908", "1913", "1920", "1937"],
+  "answer": "B",
+  "category": "Musiqi",
+  "difficulty": 5,
+  "explanation": "«Arşın mal alan» 1913-cü ildə yazılıb."
+ },
+ {
+  "id": 56,
+  "question": "Futbol komandası meydanda eyni anda neçə oyunçu ilə təmsil olunur?",
+  "options": ["9", "10", "11", "12"],
+  "answer": "C",
+  "category": "İdman",
+  "difficulty": 2,
+  "explanation": "Hər komanda meydanda qapıçı da daxil olmaqla 11 oyunçu ilə təmsil olunur."
+ },
+ {
+  "id": 57,
+  "question": "Olimpiya bayrağında neçə halqa var?",
+  "options": ["4", "5", "6", "7"],
+  "answer": "B",
+  "category": "İdman",
+  "difficulty": 2,
+  "explanation": "Olimpiya bayrağında beş qitəni simvolizə edən 5 halqa var."
+ },
+ {
+  "id": 58,
+  "question": "2022-ci ildə Qətərdə keçirilən FIFA Dünya Kubokunun qalibi hansı komanda olub?",
+  "options": ["Argentina", "Fransa", "Braziliya", "Xorvatiya"],
+  "answer": "A",
+  "category": "İdman",
+  "difficulty": 4,
+  "explanation": "Argentina finalda Fransanı penaltilər seriyasında məğlub edərək çempion olub."
+ },
+ {
+  "id": 59,
+  "question": "Şahmat taxtasında cəmi neçə xana var?",
+  "options": ["32", "48", "64", "81"],
+  "answer": "C",
+  "category": "İdman",
+  "difficulty": 4,
+  "explanation": "Şahmat taxtası 8 × 8 = 64 xanadan ibarətdir."
+ },
+ {
+  "id": 60,
+  "question": "İlk FIFA Dünya Çempionatı hansı ildə keçirilib?",
+  "options": ["1930", "1934", "1950", "1958"],
+  "answer": "A",
+  "category": "İdman",
+  "difficulty": 5,
+  "explanation": "İlk Dünya Çempionatı 1930-cu ildə Uruqvayda keçirilib."
+ },
+ {
+  "id": 61,
+  "question": "Yer səthinin təxminən neçə faizi su ilə örtülüdür?",
+  "options": ["30%", "50%", "71%", "90%"],
+  "answer": "C",
+  "category": "Təbiət",
+  "difficulty": 2,
+  "explanation": "Yer səthinin təxminən 71%-i su ilə örtülüdür."
+ },
+ {
+  "id": 62,
+  "question": "Göy qurşağında neçə əsas rəng ayırd edilir?",
+  "options": ["6", "7", "8", "9"],
+  "answer": "B",
+  "category": "Təbiət",
+  "difficulty": 2,
+  "explanation": "Ənənəvi olaraq göy qurşağında 7 rəng ayırd edilir."
+ },
+ {
+  "id": 63,
+  "question": "Təbiətdə ən sərt mineral hansıdır?",
+  "options": ["Kvars", "Topaz", "Korund", "Almaz"],
+  "answer": "D",
+  "category": "Təbiət",
+  "difficulty": 4,
+  "explanation": "Almaz Mos şkalasında ən yüksək sərtliyə (10) malik təbii mineraldır."
+ },
+ {
+  "id": 64,
+  "question": "Dünyanın ən böyük isti səhrası hansıdır?",
+  "options": ["Qobi", "Kalahari", "Saxara", "Qaraqum"],
+  "answer": "C",
+  "category": "Təbiət",
+  "difficulty": 4,
+  "explanation": "Saxara dünyanın ən böyük isti səhrasıdır."
+ },
+ {
+  "id": 65,
+  "question": "Yer atmosferinin ən böyük hissəsini hansı qaz təşkil edir?",
+  "options": ["Oksigen", "Azot", "Karbon qazı", "Arqon"],
+  "answer": "B",
+  "category": "Təbiət",
+  "difficulty": 5,
+  "explanation": "Atmosferin təxminən 78%-i azotdan ibarətdir."
+ },
+ {
+  "id": 66,
+  "question": "Quruda yaşayan ən hündür heyvan hansıdır?",
+  "options": ["Fil", "Zürafə", "Dəvə", "Ayı"],
+  "answer": "B",
+  "category": "Heyvanlar",
+  "difficulty": 2,
+  "explanation": "Zürafə quruda yaşayan ən hündür heyvandır."
+ },
+ {
+  "id": 67,
+  "question": "Quruda ən sürətli qaçan heyvan hansıdır?",
+  "options": ["Aslan", "Pələng", "At", "Çita"],
+  "answer": "D",
+  "category": "Heyvanlar",
+  "difficulty": 2,
+  "explanation": "Çita qısa məsafədə saatda 100 km-dən çox sürət inkişaf etdirə bilir."
+ },
+ {
+  "id": 68,
+  "question": "Delfinlər hansı heyvan sinfinə aiddir?",
+  "options": ["Balıqlar", "Sürünənlər", "Məməlilər", "Suda-quruda yaşayanlar"],
+  "answer": "C",
+  "category": "Heyvanlar",
+  "difficulty": 4,
+  "explanation": "Delfinlər balıq deyil, südəmər heyvanlardır (məməlilər)."
+ },
+ {
+  "id": 69,
+  "question": "Yer üzündə yaşayan ən iri quş növü hansıdır?",
+  "options": ["Dəvəquşu", "Qartal", "Pinqvin", "Flaminqo"],
+  "answer": "A",
+  "category": "Heyvanlar",
+  "difficulty": 4,
+  "explanation": "Dəvəquşu müasir quşlar arasında ən böyük növdür."
+ },
+ {
+  "id": 70,
+  "question": "Ahtapotun neçə ürəyi var?",
+  "options": ["1", "2", "3", "8"],
+  "answer": "C",
+  "category": "Heyvanlar",
+  "difficulty": 5,
+  "explanation": "Ahtapotun üç ürəyi var: biri bədən üçün, ikisi qəlsəmələr üçün."
+ },
+ {
+  "id": 71,
+  "question": "Azərbaycan ədəbiyyatında «Xəmsə» (Beş poema) əsərinin müəllifi kimdir?",
+  "options": ["Füzuli", "Nəsimi", "Nizami Gəncəvi", "Xaqani Şirvani"],
+  "answer": "C",
+  "category": "Ədəbiyyat",
+  "difficulty": 2,
+  "explanation": "«Xəmsə» Nizami Gəncəvinin beş poemadan ibarət məşhur əsəridir."
+ },
+ {
+  "id": 72,
+  "question": "«Sevil» pyesinin müəllifi kimdir?",
+  "options": ["Cəfər Cabbarlı", "Mirzə Fətəli Axundzadə", "Cəlil Məmmədquliyev", "Hüseyn Cavid"],
+  "answer": "A",
+  "category": "Ədəbiyyat",
+  "difficulty": 2,
+  "explanation": "«Sevil» Cəfər Cabbarlının 1928-ci ildə yazdığı pyesdir."
+ },
+ {
+  "id": 73,
+  "question": "Azərbaycan Respublikasının Dövlət Himninin sözlərinin müəllifi kimdir?",
+  "options": ["Səməd Vurğun", "Rəsul Rza", "Əhməd Cavad", "Bəxtiyar Vahabzadə"],
+  "answer": "C",
+  "category": "Ədəbiyyat",
+  "difficulty": 4,
+  "explanation": "Himnin sözləri Əhməd Cavada, musiqisi Üzeyir Hacıbəyliyə məxsusdur."
+ },
+ {
+  "id": 74,
+  "question": "«Dəli Kür» romanının müəllifi kimdir?",
+  "options": ["Anar", "İsmayıl Şıxlı", "Mir Cəlal", "Elçin"],
+  "answer": "B",
+  "category": "Ədəbiyyat",
+  "difficulty": 4,
+  "explanation": "«Dəli Kür» romanı İsmayıl Şıxlının əsəridir."
+ },
+ {
+  "id": 75,
+  "question": "«Molla Nəsrəddin» satirik jurnalı ilk dəfə hansı ildə nəşr olunub?",
+  "options": ["1906", "1903", "1911", "1920"],
+  "answer": "A",
+  "category": "Ədəbiyyat",
+  "difficulty": 5,
+  "explanation": "Jurnalın ilk sayı 1906-cı ildə Tiflisdə Cəlil Məmmədquluzadənin redaktorluğu ilə çıxıb."
+ },
+ {
+  "id": 76,
+  "question": "«Mona Liza» tablosunun müəllifi kimdir?",
+  "options": ["Rafael", "Leonardo da Vinçi", "Mikelancelo", "Sandro Botiçelli"],
+  "answer": "B",
+  "category": "İncəsənət və mədəniyyət",
+  "difficulty": 2,
+  "explanation": "«Mona Liza» Leonardo da Vinçinin əsəridir."
+ },
+ {
+  "id": 77,
+  "question": "Pablo Pikasso hansı incəsənət cərəyanının yaradıcılarından biri sayılır?",
+  "options": ["Barokko", "İmpressionizm", "Realizm", "Kubizm"],
+  "answer": "D",
+  "category": "İncəsənət və mədəniyyət",
+  "difficulty": 4,
+  "explanation": "Pikasso Jorj Brak ilə birlikdə kubizmin əsasını qoyub."
+ },
+ {
+  "id": 78,
+  "question": "Novruz bayramı hansı təbiət hadisəsi ilə əlaqələndirilir?",
+  "options": ["Yay gündönümü", "Qış gündönümü", "Yaz bərabərliyi", "Payız bərabərliyi"],
+  "answer": "C",
+  "category": "İncəsənət və mədəniyyət",
+  "difficulty": 4,
+  "explanation": "Novruz martın 20–21-də qeyd olunan yaz bərabərliyi ilə bağlıdır."
+ },
+ {
+  "id": 79,
+  "question": "Bakının İçərişəhər tarixi memarlıq qoruğu hansı ildə UNESCO-nun Dünya İrsi siyahısına daxil edilib?",
+  "options": ["1995", "2000", "2007", "2010"],
+  "answer": "B",
+  "category": "İncəsənət və mədəniyyət",
+  "difficulty": 5,
+  "explanation": "İçərişəhər Şirvanşahlar Sarayı və Qız Qalası ilə birlikdə 2000-ci ildə siyahıya daxil edilib."
+ },
+ {
+  "id": 80,
+  "question": "Bakıdakı Heydər Əliyev Mərkəzinin memarı kimdir?",
+  "options": ["Zaha Hadid", "Frank Gehry", "Norman Foster", "Santiago Kalatrava"],
+  "answer": "A",
+  "category": "İncəsənət və mədəniyyət",
+  "difficulty": 5,
+  "explanation": "Heydər Əliyev Mərkəzinin layihəsini memar Zaha Hadid hazırlayıb."
+ },
+ {
+  "id": 81,
+  "question": "Nisbilik nəzəriyyəsinin yaradıcısı kimdir?",
+  "options": ["Nikola Tesla", "İsaak Nyuton", "Albert Eynşteyn", "Maks Plank"],
+  "answer": "C",
+  "category": "Məşhur şəxsiyyətlər",
+  "difficulty": 2,
+  "explanation": "Nisbilik nəzəriyyəsini Albert Eynşteyn yaradıb."
+ },
+ {
+  "id": 82,
+  "question": "Heydər Əliyev hansı şəhərdə anadan olub?",
+  "options": ["Naxçıvan", "Bakı", "Gəncə", "Şəki"],
+  "answer": "A",
+  "category": "Məşhur şəxsiyyətlər",
+  "difficulty": 4,
+  "explanation": "Heydər Əliyev 1923-cü il mayın 10-da Naxçıvan şəhərində anadan olub."
+ },
+ {
+  "id": 83,
+  "question": "Mari Küri hansı iki elm sahəsində Nobel mükafatı alıb?",
+  "options": ["Kimya və tibb", "Fizika və kimya", "Fizika və tibb", "Kimya və ədəbiyyat"],
+  "answer": "B",
+  "category": "Məşhur şəxsiyyətlər",
+  "difficulty": 4,
+  "explanation": "Mari Küri 1903-cü ildə fizika, 1911-ci ildə kimya üzrə Nobel mükafatı alıb."
+ },
+ {
+  "id": 84,
+  "question": "Bakıda anadan olmuş alim Lütfi Zadə hansı nəzəriyyənin banisidir?",
+  "options": ["Kvant mexanikası", "Nisbilik nəzəriyyəsi", "Oyunlar nəzəriyyəsi", "Qeyri-səlis (fuzzy) məntiq"],
+  "answer": "D",
+  "category": "Məşhur şəxsiyyətlər",
+  "difficulty": 5,
+  "explanation": "Lütfi Zadə 1965-ci ildə qeyri-səlis çoxluqlar və qeyri-səlis məntiq nəzəriyyəsini irəli sürüb."
+ },
+ {
+  "id": 85,
+  "question": "Bakıda anadan olmuş fizik Lev Landau Nobel mükafatını hansı ildə alıb?",
+  "options": ["1952", "1962", "1972", "1978"],
+  "answer": "B",
+  "category": "Məşhur şəxsiyyətlər",
+  "difficulty": 5,
+  "explanation": "Lev Landau 1962-ci ildə fizika üzrə Nobel mükafatına layiq görülüb."
+ },
+ {
+  "id": 86,
+  "question": "Penisillini kim kəşf edib?",
+  "options": ["Lui Paster", "Robert Kox", "Edvard Cenner", "Aleksandr Fleminq"],
+  "answer": "D",
+  "category": "İxtiralar və kəşflər",
+  "difficulty": 2,
+  "explanation": "Penisillini 1928-ci ildə Aleksandr Fleminq kəşf edib."
+ },
+ {
+  "id": 87,
+  "question": "Avropada hərəkətli hərflərlə çap üsulunu kim ixtira edib?",
+  "options": ["Leonardo da Vinçi", "Yohan Qutenberq", "Tomas Edison", "Qalileo Qalilei"],
+  "answer": "B",
+  "category": "İxtiralar və kəşflər",
+  "difficulty": 4,
+  "explanation": "Yohan Qutenberq XV əsrin ortalarında Avropada hərəkətli hərflərlə çap dəzgahını yaradıb."
+ },
+ {
+  "id": 88,
+  "question": "İnsanın yaratdığı ilk süni Yer peyki hansı idi?",
+  "options": ["Explorer-1", "Vostok-1", "Sputnik-1", "Apollo-11"],
+  "answer": "C",
+  "category": "İxtiralar və kəşflər",
+  "difficulty": 4,
+  "explanation": "Sputnik-1 1957-ci il oktyabrın 4-də orbitə çıxarılıb."
+ },
+ {
+  "id": 89,
+  "question": "X-şüalarını (rentgen şüalarını) 1895-ci ildə kim kəşf edib?",
+  "options": ["Anri Bekkerel", "Mari Küri", "Vilhelm Rentgen", "Ernest Rezerford"],
+  "answer": "C",
+  "category": "İxtiralar və kəşflər",
+  "difficulty": 5,
+  "explanation": "X-şüalarını alman fiziki Vilhelm Rentgen kəşf edib."
+ },
+ {
+  "id": 90,
+  "question": "DNT-nin ikiqat spiral quruluşunu 1953-cü ildə hansı alimlər təklif ediblər?",
+  "options": ["Paster və Kox", "Uotson və Krik", "Mendel və Darvin", "Bor və Eynşteyn"],
+  "answer": "B",
+  "category": "İxtiralar və kəşflər",
+  "difficulty": 5,
+  "explanation": "DNT-nin ikiqat spiral modelini Ceyms Uotson və Frensis Krik təklif ediblər."
+ },
+ {
+  "id": 91,
+  "question": "Günəş sisteminin ən böyük planeti hansıdır?",
+  "options": ["Yupiter", "Saturn", "Neptun", "Uran"],
+  "answer": "A",
+  "category": "Kosmos və astronomiya",
+  "difficulty": 2,
+  "explanation": "Yupiter Günəş sisteminin ən böyük planetidir."
+ },
+ {
+  "id": 92,
+  "question": "Aya ilk ayaq basan insan kimdir?",
+  "options": ["Yuri Qaqarin", "Nil Armstronq", "Baz Oldrin", "Con Qlenn"],
+  "answer": "B",
+  "category": "Kosmos və astronomiya",
+  "difficulty": 4,
+  "explanation": "Nil Armstronq 1969-cu il iyulun 20-də Aya ilk ayaq basan insan olub."
+ },
+ {
+  "id": 93,
+  "question": "Günəşə ən yaxın planet hansıdır?",
+  "options": ["Venera", "Mars", "Merkuri", "Yer"],
+  "answer": "C",
+  "category": "Kosmos və astronomiya",
+  "difficulty": 4,
+  "explanation": "Merkuri Günəşə ən yaxın planetdir."
+ },
+ {
+  "id": 94,
+  "question": "Saturnun ən böyük peyki hansıdır?",
+  "options": ["Europa", "Ganimed", "Triton", "Titan"],
+  "answer": "D",
+  "category": "Kosmos və astronomiya",
+  "difficulty": 5,
+  "explanation": "Titan Saturnun ən böyük peykidir."
+ },
+ {
+  "id": 95,
+  "question": "1990-cı ildə orbitə çıxarılan məşhur kosmik teleskop hansıdır?",
+  "options": ["Kepler", "Habbl", "Ceyms Uebb", "Spitzer"],
+  "answer": "B",
+  "category": "Kosmos və astronomiya",
+  "difficulty": 5,
+  "explanation": "Habbl kosmik teleskopu 1990-cı ilin aprelində orbitə çıxarılıb."
+ },
+ {
+  "id": 96,
+  "question": "Plovun əsas tərkib hissəsi hansı məhsuldur?",
+  "options": ["Buğda", "Düyü", "Arpa", "Qarğıdalı"],
+  "answer": "B",
+  "category": "Mətbəx və maraqlı faktlar",
+  "difficulty": 2,
+  "explanation": "Plov əsasən düyüdən hazırlanır."
+ },
+ {
+  "id": 97,
+  "question": "Azərbaycanda çay adətən hansı formalı ənənəvi stəkanlarda süzülür?",
+  "options": ["Dairəvi qədəh", "Konus", "Armudu", "Kvadrat"],
+  "answer": "C",
+  "category": "Mətbəx və maraqlı faktlar",
+  "difficulty": 4,
+  "explanation": "Armudu stəkan Azərbaycan çay mədəniyyətinin simvolu sayılır."
+ },
+ {
+  "id": 98,
+  "question": "Dünyanın ən bahalı ədviyyatı hansıdır?",
+  "options": ["Vanil", "Darçın", "Qara istiot", "Zəfəran"],
+  "answer": "D",
+  "category": "Mətbəx və maraqlı faktlar",
+  "difficulty": 4,
+  "explanation": "Zəfəran çəkiyə görə dünyanın ən bahalı ədviyyatı sayılır."
+ },
+ {
+  "id": 99,
+  "question": "Qəhvənin vətəni sayılan ölkə hansıdır?",
+  "options": ["Efiopiya", "Braziliya", "Kolumbiya", "Yəmən"],
+  "answer": "A",
+  "category": "Mətbəx və maraqlı faktlar",
+  "difficulty": 5,
+  "explanation": "Qəhvə bitkisinin vətəni Efiopiya sayılır."
+ },
+ {
+  "id": 100,
+  "question": "Kartofun vətəni hansı qitə sayılır?",
+  "options": ["Avropa", "Asiya", "Cənubi Amerika", "Afrika"],
+  "answer": "C",
+  "category": "Mətbəx və maraqlı faktlar",
+  "difficulty": 5,
+  "explanation": "Kartof Cənubi Amerikanın And dağları bölgəsindən yayılıb."
+ }
+]
